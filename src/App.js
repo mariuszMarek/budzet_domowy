@@ -1,4 +1,4 @@
-import GlownaAplikacja from "./pages/glowna_aplikacja";
+import GlownaAplikacja from "./pages/GlownaAplikacja";
 import { BrowserRouter} from "react-router-dom";
 
 export default function App() {
